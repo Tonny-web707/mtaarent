@@ -214,3 +214,54 @@ html {
   background: var(--brand-color);
   color: #ffffff;
 }
+
+
+/* =====================================
+   MtaaRent - Burgundy & Champagne Theme
+   LIGHT MODE
+===================================== */
+
+:root,
+[data-theme="light"] {
+  --bg-primary: #F8F1E9;
+  --bg-secondary: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --bg-input: #FFFFFF;
+
+  --text-primary: #382C2B;
+  --text-secondary: #796B66;
+
+  --border-color: #E9DDD2;
+
+  --brand-color: #702D3B;
+  --brand-hover: #57212D;
+
+  --footer-bg: #3A2028;
+  --footer-text: #FFFFFF;
+
+  --shadow: 0 4px 18px rgba(112, 45, 59, 0.09);
+}
+
+/* =====================================
+   DARK MODE
+===================================== */
+
+[data-theme="dark"] {
+  --bg-primary: #171316;
+  --bg-secondary: #211A1E;
+  --bg-card: #2A2025;
+  --bg-input: #30252B;
+
+  --text-primary: #F8F1E9;
+  --text-secondary: #C8B7B1;
+
+  --border-color: #49363F;
+
+  --brand-color: #C17A88;
+  --brand-hover: #D4939F;
+
+  --footer-bg: #100D10;
+  --footer-text: #F8F1E9;
+
+  --shadow: 0 4px 18px rgba(0, 0, 0, 0.3);
+}
