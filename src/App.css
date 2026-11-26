@@ -780,3 +780,211 @@ textarea:focus {
     font-size: 0.8rem;
   }
 }
+
+
+/* =========================================
+   MTAARENT - INTERACTIVE HOVER EFFECTS
+========================================= */
+
+/* Smooth transitions for interactive elements */
+.property-card,
+button,
+.add-button,
+.contact-button,
+.edit-button,
+.report-button,
+.property-bottom a,
+.clear-filters-button,
+.nav-links a,
+.back-link,
+.theme-toggle {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background-color 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+/* =========================================
+   PROPERTY CARD HOVER EFFECT
+========================================= */
+
+.property-card {
+  cursor: pointer;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.property-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* House image zoom effect */
+.property-card img {
+  transition: transform 0.4s ease;
+}
+
+.property-card:hover img {
+  transform: scale(1.04);
+}
+
+/* Property title hover */
+.property-content h3 {
+  transition: color 0.25s ease;
+}
+
+.property-card:hover .property-content h3 {
+  color: var(--brand-color);
+}
+
+/* =========================================
+   NAVIGATION HOVER EFFECTS
+========================================= */
+
+.nav-links a:not(.add-button) {
+  position: relative;
+}
+
+.nav-links a:not(.add-button)::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background: var(--brand-color);
+  transition: width 0.25s ease;
+}
+
+.nav-links a:not(.add-button):hover::after {
+  width: 100%;
+}
+
+/* =========================================
+   BUTTON HOVER EFFECTS
+========================================= */
+
+button,
+.add-button,
+.contact-button,
+.edit-button,
+.report-button,
+.property-bottom a,
+.clear-filters-button {
+  cursor: pointer;
+}
+
+/* General button lift */
+button:hover,
+.add-button:hover,
+.contact-button:hover,
+.edit-button:hover,
+.report-button:hover,
+.property-bottom a:hover,
+.clear-filters-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+/* Main green buttons */
+.hero-search button:hover,
+.property-form button:hover,
+.form-page button:hover,
+.no-properties button:hover {
+  background: var(--brand-hover);
+}
+
+/* Theme toggle hover */
+.theme-toggle:hover {
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   FILTER PANEL HOVER
+========================================= */
+
+.filter-panel {
+  transition: box-shadow 0.3s ease;
+}
+
+.filter-panel:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* Input focus effects */
+input,
+select,
+textarea {
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--brand-color);
+  box-shadow: 0 0 0 3px rgba(23, 107, 80, 0.12);
+}
+
+/* =========================================
+   VERIFIED BADGE HOVER
+========================================= */
+
+.verified {
+  transition: transform 0.2s ease;
+}
+
+.verified:hover {
+  transform: scale(1.05);
+}
+
+/* =========================================
+   REPORT BUTTON HOVER
+========================================= */
+
+.report-button:hover {
+  background: var(--danger-color);
+  color: white;
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+/* Keyboard users can see which element is focused */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--brand-color);
+  outline-offset: 3px;
+}
+
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Disable hover movement on touch devices */
+@media (hover: none) {
+  .property-card:hover,
+  button:hover,
+  .add-button:hover {
+    transform: none;
+  }
+
+  .property-card:hover img {
+    transform: none;
+  }
+}
