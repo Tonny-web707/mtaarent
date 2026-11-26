@@ -988,3 +988,47 @@ textarea:focus-visible {
     transform: none;
   }
 }
+
+/* =========================================
+   MtaaRent - Application Background Image
+========================================= */
+
+/* Light theme */
+[data-theme="light"] body,
+:root body {
+  background-color: #F8F1E9;
+  background-image:
+    linear-gradient(
+      rgba(248, 241, 233, 0.91),
+      rgba(248, 241, 233, 0.91)
+    ),
+    url("./assets/mtaarent-background.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* Dark theme */
+[data-theme="dark"] body {
+  background-color: #171316;
+  background-image:
+    linear-gradient(
+      rgba(23, 19, 22, 0.93),
+      rgba(23, 19, 22, 0.93)
+    ),
+    url("./assets/mtaarent-background.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* Mobile background */
+@media (max-width: 768px) {
+  [data-theme] body {
+    background-attachment: scroll;
+  }
+}
