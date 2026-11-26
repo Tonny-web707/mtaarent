@@ -14,51 +14,37 @@ function Navbar() {
   const { theme, toggleTheme } = useTheme();
 
   return (
-    <nav className="navbar">
-      {/* Logo */}
-      <Link to="/" className="logo" aria-label="MtaaRent home">
-        <Home size={24} />
-        <span>MtaaRent</span>
+    <nav className="navbar premium-navbar">
+      <Link to="/" className="logo premium-logo" aria-label="MtaaRent home">
+        <span className="premium-logo-icon">
+          <Home size={23} />
+        </span>
+
+        <span>
+          Mtaa<span>Rent</span>
+          <small>YOUR NEXT HOME</small>
+        </span>
       </Link>
 
-      {/* Navigation links */}
-      <div className="nav-links">
-        <NavLink
-          to="/"
-          end
-          className={({ isActive }) =>
-            isActive ? "active" : ""
-          }
-        >
-          <Home size={16} />
+      <div className="nav-links premium-nav-links">
+        <NavLink to="/" end>
           Home
         </NavLink>
 
-        <NavLink
-          to="/properties"
-          className={({ isActive }) =>
-            isActive ? "active" : ""
-          }
-        >
+        <NavLink to="/properties">
           <Search size={16} />
           Find a House
         </NavLink>
 
-        <NavLink
-          to="/add-property"
-          className={({ isActive }) =>
-            `add-button ${isActive ? "active" : ""}`
-          }
-        >
-          <PlusCircle size={16} />
+        <NavLink to="/add-property" className="add-button premium-list-button">
+          <PlusCircle size={17} />
           List Property
         </NavLink>
       </div>
 
-      {/* Dark / Light mode toggle */}
       <button
         type="button"
-        className="theme-toggle"
+        className="theme-toggle premium-theme-toggle"
         onClick={toggleTheme}
         aria-label={
           theme === "light"
@@ -73,13 +59,13 @@ function Navbar() {
       >
         {theme === "light" ? (
           <>
-            <Moon size={19} />
-            <span>Dark Mode</span>
+            <Moon size={18} />
+            <span>Dark</span>
           </>
         ) : (
           <>
-            <Sun size={19} />
-            <span>Light Mode</span>
+            <Sun size={18} />
+            <span>Light</span>
           </>
         )}
       </button>

@@ -1,17 +1,31 @@
 
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 
 import { usePropertyContext } from "../context/PropertyContext";
 
 function Properties() {
   const { properties, loading, error } = usePropertyContext();
 
-  // Search and filter states
-  const [searchTerm, setSearchTerm] = useState("");
-  const [propertyType, setPropertyType] = useState("All");
-  const [minRent, setMinRent] = useState("");
-  const [maxRent, setMaxRent] = useState("");
+  // Read search filters from the homepage URL
+  const [searchParams] = useSearchParams();
+
+  // Initialize filter states using URL parameters
+  const [searchTerm, setSearchTerm] = useState(
+    () => searchParams.get("location") || ""
+  );
+
+  const [propertyType, setPropertyType] = useState(
+    () => searchParams.get("type") || "All"
+  );
+
+  const [minRent, setMinRent] = useState(
+    () => searchParams.get("minRent") || ""
+  );
+
+  const [maxRent, setMaxRent] = useState(
+    () => searchParams.get("maxRent") || ""
+  );
 
   // Validate the selected rent range
   const invalidRentRange =

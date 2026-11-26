@@ -1032,3 +1032,789 @@ textarea:focus-visible {
     background-attachment: scroll;
   }
 }
+
+
+/* =========================================
+   MTAARENT PREMIUM HOMEPAGE
+   BURGUNDY & CHAMPAGNE
+========================================= */
+
+/* Updated supporting theme colors */
+
+:root,
+[data-theme="light"] {
+  --bg-accent: #F1E3E0;
+  --bg-accent-hover: #E8D2D0;
+  --surface-border: #E9DDD2;
+  --muted-color: #88766F;
+  --filter-label: #49333A;
+  --danger-bg: #FCEBE8;
+  --danger-color: #A83232;
+}
+
+[data-theme="dark"] {
+  --bg-accent: #422A33;
+  --bg-accent-hover: #563641;
+  --surface-border: #49363F;
+  --muted-color: #C8B7B1;
+  --filter-label: #E8D8D4;
+  --danger-bg: #492B30;
+  --danger-color: #FF9B9B;
+}
+
+/* =========================================
+   PREMIUM NAVIGATION
+========================================= */
+
+.premium-navbar {
+  background: #702D3B;
+  color: #FFFFFF;
+  padding: 13px 6%;
+  min-height: 78px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.13);
+  box-shadow: 0 5px 22px rgba(55, 20, 30, 0.16);
+}
+
+.premium-logo {
+  color: #FFFFFF;
+  gap: 11px;
+  font-size: 1.5rem;
+  letter-spacing: -0.7px;
+}
+
+.premium-logo:hover {
+  color: #F1D7C5;
+}
+
+.premium-logo > span:last-child {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+}
+
+.premium-logo > span:last-child > span {
+  color: #E5C39B;
+}
+
+.premium-logo small {
+  margin-top: 5px;
+  color: #E8D5CB;
+  font-size: 8px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.premium-logo-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+}
+
+.premium-nav-links {
+  gap: 30px;
+}
+
+.premium-nav-links a {
+  color: #F8EEE9;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.premium-nav-links a:hover,
+.premium-nav-links a.active {
+  color: #E8C79F;
+}
+
+.premium-nav-links .premium-list-button {
+  background: #E8C79F;
+  color: #57212D;
+  border: 1px solid #E8C79F;
+  border-radius: 7px;
+  padding: 12px 18px;
+}
+
+.premium-nav-links .premium-list-button:hover,
+.premium-nav-links .premium-list-button.active {
+  background: #F5E2C9;
+  color: #57212D;
+}
+
+.premium-theme-toggle {
+  background: rgba(255, 255, 255, 0.1);
+  color: #FFFFFF;
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+.premium-theme-toggle:hover {
+  background: #E8C79F;
+  color: #57212D;
+  border-color: #E8C79F;
+}
+
+/* =========================================
+   FULL-WIDTH HERO
+========================================= */
+
+.premium-hero {
+  min-height: 660px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  isolation: isolate;
+  background: #38202A;
+}
+
+.premium-hero-image {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 55%;
+}
+
+.premium-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(35, 17, 24, 0.88) 0%,
+      rgba(48, 25, 33, 0.75) 48%,
+      rgba(48, 25, 33, 0.25) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(35, 17, 24, 0.28),
+      transparent 60%
+    );
+}
+
+.premium-hero-content {
+  width: min(1200px, 88%);
+  margin: 0 auto;
+  padding: 85px 0 75px;
+  color: #FFFFFF;
+}
+
+.premium-eyebrow,
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  color: #E8C79F;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+}
+
+.eyebrow-line {
+  display: inline-block;
+  width: 25px;
+  height: 1px;
+  background: #E8C79F;
+}
+
+.premium-hero h1 {
+  margin: 25px 0 18px;
+  color: #FFFFFF;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(45px, 6.5vw, 78px);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -2px;
+}
+
+.premium-hero h1 span {
+  color: #E8C79F;
+  font-style: italic;
+}
+
+.premium-hero-description {
+  max-width: 550px;
+  margin: 0;
+  color: #F0E6E2;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   PREMIUM SEARCH BAR
+========================================= */
+
+.premium-search {
+  width: 100%;
+  max-width: 1080px;
+  margin: 38px 0 0;
+  padding: 13px;
+  display: grid;
+  grid-template-columns: 1.35fr 1fr 1.1fr auto;
+  align-items: center;
+  gap: 8px;
+  background: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 13px;
+  box-shadow: 0 18px 55px rgba(0, 0, 0, 0.2);
+}
+
+.premium-search-field {
+  min-width: 0;
+  min-height: 57px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 9px 13px;
+  color: #702D3B;
+  border-right: 1px solid #E9DDD2;
+}
+
+.premium-search-field svg {
+  flex-shrink: 0;
+}
+
+.premium-search-field > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.premium-search-field label {
+  display: block;
+  margin-bottom: 5px;
+  color: #49333A;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.premium-search-field input,
+.premium-search-field select {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #382C2B;
+  font-size: 13px;
+  font-weight: 500;
+  box-shadow: none;
+}
+
+.premium-search-field input:focus,
+.premium-search-field select:focus {
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+.premium-search-field input::placeholder {
+  color: #9B8B84;
+}
+
+.premium-search-field select {
+  cursor: pointer;
+}
+
+.premium-search-button {
+  min-height: 55px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 0 22px;
+  border: none;
+  border-radius: 9px;
+  background: #702D3B;
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.premium-search-button:hover {
+  background: #57212D;
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px rgba(112, 45, 59, 0.22);
+}
+
+/* =========================================
+   HERO FOOTER LINKS
+========================================= */
+
+.premium-hero-footer {
+  max-width: 1080px;
+  margin-top: 23px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.premium-hero-footer > span,
+.premium-hero-footer > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #F3E9E4;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.premium-hero-footer > a {
+  color: #E8C79F;
+  font-weight: 600;
+}
+
+.premium-hero-footer > a:hover {
+  color: #FFFFFF;
+}
+
+/* =========================================
+   INTRODUCTION AND BENEFITS
+========================================= */
+
+.home-intro {
+  padding: 95px 7%;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 65px;
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.home-intro h2 {
+  margin: 20px 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(32px, 4vw, 45px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.home-intro h2 span {
+  color: var(--brand-color);
+  font-style: italic;
+}
+
+.home-intro > div:first-child > p {
+  max-width: 460px;
+  color: var(--text-secondary);
+  line-height: 1.9;
+}
+
+.home-benefits {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.benefit-item {
+  min-width: 0;
+}
+
+.benefit-icon {
+  width: 49px;
+  height: 49px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 18px;
+  background: var(--bg-accent);
+  color: var(--brand-color);
+  border-radius: 12px;
+}
+
+.benefit-item h3 {
+  margin-bottom: 9px;
+  color: var(--text-primary);
+  font-size: 15px;
+}
+
+.benefit-item p {
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   FEATURED PROPERTY SECTION
+========================================= */
+
+.premium-featured {
+  padding: 85px 7%;
+  background: var(--bg-primary);
+}
+
+.featured-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 25px;
+  margin-bottom: 32px;
+}
+
+.featured-heading h2 {
+  margin: 13px 0 9px;
+  color: var(--text-primary);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(30px, 4vw, 43px);
+  font-weight: 500;
+}
+
+.featured-heading p {
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.view-all-link,
+.featured-bottom-link a,
+.home-empty-state a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--brand-color);
+  font-weight: 700;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.view-all-link:hover,
+.featured-bottom-link a:hover,
+.home-empty-state a:hover {
+  color: var(--brand-hover);
+}
+
+.premium-featured .property-grid {
+  gap: 27px;
+}
+
+.premium-featured .property-card {
+  border-radius: 13px;
+  border-color: var(--surface-border);
+}
+
+.premium-featured .property-card img {
+  height: 235px;
+}
+
+.featured-bottom-link {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+/* =========================================
+   EMPTY FEATURED LISTINGS
+========================================= */
+
+.home-empty-state {
+  padding: 55px 20px;
+  text-align: center;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  color: var(--text-primary);
+}
+
+.home-empty-state > svg {
+  color: var(--brand-color);
+  margin-bottom: 17px;
+}
+
+.home-empty-state h3 {
+  margin-bottom: 12px;
+}
+
+.home-empty-state p {
+  max-width: 500px;
+  margin: 0 auto 20px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.home-empty-state a {
+  justify-content: center;
+}
+
+/* =========================================
+   LANDLORD CALL TO ACTION
+========================================= */
+
+.landlord-cta {
+  margin: 0;
+  padding: 65px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  background: #702D3B;
+  color: #FFFFFF;
+}
+
+.landlord-cta .section-eyebrow {
+  color: #E8C79F;
+}
+
+.landlord-cta h2 {
+  margin: 14px 0;
+  color: #FFFFFF;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 500;
+}
+
+.landlord-cta p {
+  max-width: 550px;
+  color: #F0E3DF;
+  line-height: 1.8;
+}
+
+.landlord-cta > a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-shrink: 0;
+  padding: 15px 22px;
+  border-radius: 8px;
+  background: #E8C79F;
+  color: #57212D;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.landlord-cta > a:hover {
+  background: #F5E2C9;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.17);
+}
+
+/* =========================================
+   PREMIUM HOMEPAGE DARK MODE
+========================================= */
+
+[data-theme="dark"] .premium-hero-overlay {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(18, 12, 16, 0.91) 0%,
+      rgba(28, 17, 23, 0.78) 50%,
+      rgba(28, 17, 23, 0.36) 100%
+    );
+}
+
+[data-theme="dark"] .premium-navbar {
+  background: #301B24;
+}
+
+[data-theme="dark"] .landlord-cta {
+  background: #301B24;
+}
+
+[data-theme="dark"] .premium-search {
+  background: #F8F1E9;
+}
+
+[data-theme="dark"] .premium-search-field {
+  border-color: #E9DDD2;
+}
+
+[data-theme="dark"] .premium-search-field label {
+  color: #49333A;
+}
+
+[data-theme="dark"] .premium-search-field input,
+[data-theme="dark"] .premium-search-field select {
+  color: #382C2B;
+}
+
+/* =========================================
+   RESPONSIVE PREMIUM HOMEPAGE
+========================================= */
+
+@media (max-width: 1000px) {
+  .premium-search {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .premium-search-field:nth-child(2) {
+    border-right: none;
+  }
+
+  .premium-search-button {
+    grid-column: 1 / -1;
+  }
+
+  .home-intro {
+    gap: 35px;
+  }
+
+  .home-benefits {
+    gap: 13px;
+  }
+}
+
+@media (max-width: 750px) {
+  .premium-navbar {
+    padding: 13px 4%;
+  }
+
+  .premium-nav-links {
+    order: 3;
+    justify-content: center;
+    gap: 18px;
+  }
+
+  .premium-hero {
+    min-height: 700px;
+  }
+
+  .premium-hero-content {
+    width: 90%;
+    padding: 65px 0;
+  }
+
+  .premium-hero-overlay {
+    background: rgba(35, 17, 24, 0.76);
+  }
+
+  .home-intro {
+    grid-template-columns: 1fr;
+    padding: 65px 6%;
+  }
+
+  .premium-featured {
+    padding: 65px 6%;
+  }
+
+  .featured-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .landlord-cta {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 55px 6%;
+  }
+}
+
+@media (max-width: 560px) {
+  .premium-logo {
+    font-size: 1.25rem;
+  }
+
+  .premium-logo-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .premium-nav-links {
+    gap: 12px;
+  }
+
+  .premium-nav-links a {
+    font-size: 12px;
+  }
+
+  .premium-nav-links .premium-list-button {
+    padding: 9px 11px;
+  }
+
+  .premium-theme-toggle {
+    padding: 9px;
+  }
+
+  .premium-theme-toggle span {
+    display: none;
+  }
+
+  .premium-hero {
+    min-height: auto;
+  }
+
+  .premium-hero-content {
+    padding: 65px 0 50px;
+  }
+
+  .premium-hero h1 {
+    font-size: 47px;
+    letter-spacing: -1.5px;
+  }
+
+  .premium-hero-description {
+    font-size: 14px;
+  }
+
+  .premium-search {
+    grid-template-columns: 1fr;
+    padding: 12px;
+    gap: 3px;
+  }
+
+  .premium-search-field {
+    border-right: none;
+    border-bottom: 1px solid #E9DDD2;
+  }
+
+  .premium-search-field:last-of-type {
+    border-bottom: none;
+  }
+
+  .premium-search-button {
+    grid-column: auto;
+    width: 100%;
+  }
+
+  .premium-hero-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .home-benefits {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .benefit-item {
+    display: grid;
+    grid-template-columns: 50px 1fr;
+    column-gap: 14px;
+  }
+
+  .benefit-icon {
+    grid-row: span 2;
+    margin-bottom: 0;
+  }
+
+  .benefit-item h3 {
+    align-self: end;
+  }
+
+  .benefit-item p {
+    margin-top: 5px;
+  }
+
+  .landlord-cta > a {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .premium-search-button,
+  .landlord-cta > a {
+    transition: none;
+  }
+}
