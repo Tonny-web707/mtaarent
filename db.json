@@ -1,0 +1,50 @@
+
+{
+  "properties": [
+    {
+      "id": "1",
+      "title": "Modern Bedsitter in Roysambu",
+      "type": "Bedsitter",
+      "location": "Roysambu",
+      "county": "Nairobi",
+      "price": 12000,
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "description": "Affordable bedsitter with reliable water and security.",
+      "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267",
+      "landlord": "John Kamau",
+      "phone": "0712345678",
+      "verified": true,
+      "latitude": -1.2186,
+      "longitude": 36.8820,
+      "amenities": [
+        "Water",
+        "Security",
+        "Parking"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Spacious Studio in Kasarani",
+      "type": "Studio",
+      "location": "Kasarani",
+      "county": "Nairobi",
+      "price": 15000,
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "description": "Comfortable studio apartment near public transport.",
+      "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688",
+      "landlord": "Mary Wanjiku",
+      "phone": "0723456789",
+      "verified": true,
+      "latitude": -1.2215,
+      "longitude": 36.8960,
+      "amenities": [
+        "Water",
+        "Parking",
+        "WiFi"
+      ]
+    }
+  ],
+  "reports": []
+}
